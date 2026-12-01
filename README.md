@@ -16,8 +16,7 @@
 7. [Data and preparation](#data-and-preparation)
 8. [Methodology](#methodology)
 9. [Limitations](#limitations)
-10. [Deploy and submit](#deploy-and-submit)
-11. [Troubleshooting](#troubleshooting)
+10. [Troubleshooting](#troubleshooting)
 
 ## Business problem
 Atlantic has daily France Top 50 data but no clear view of how content attributes relate to chart success. This project answers four questions:
@@ -159,43 +158,6 @@ Derived fields: duration buckets (short under 2.5 min, medium 2.5 to 3.5, long o
 - Results are association, not cause, and sensitive to a few high-volume artists.
 - The within-artist test covers only 12 artists, and the prediction models use 674 new tracks, so their intervals are wide. Artist and promotion data are not in the file.
 - 1,758 entries labelled single belong to releases with 2 to 10 tracks (EPs or multi-track singles).
-
-## Deploy and submit
-### 1. Push to GitHub
-Create a new repository (the **+** menu, then **New repository**), then from this folder:
-
-```bash
-git init
-git add .
-git commit -m "France Top 50 analysis and Streamlit dashboard"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<repo-name>.git
-git push -u origin main
-```
-
-Keep `app.py`, `top50_core.py`, `requirements.txt` and `Atlantic_France.csv` in the repository root so the deployed app can find them.
-
-### 2. Deploy on Streamlit Community Cloud
-1. Go to [streamlit.io](https://streamlit.io), open Cloud and join using **Continue with GitHub** (the same account that holds the repo).
-2. Click **Create app**, choose the repository and branch, and set the main file to `app.py`.
-3. Deploy. The first build takes a few minutes; the **Share** button then gives the public app link.
-
-Live dashboard: [france-top50-content-analysis-eavke8c776tspqhcbhsqir.streamlit.app](https://france-top50-content-analysis-eavke8c776tspqhcbhsqir.streamlit.app/)
-
-### 3. Deliverables and submission checklist
-| Item | Format | Notes |
-| --- | --- | --- |
-| GitHub repository link | URL | The repository from step 1 |
-| Research paper | PDF on Google Drive | Set sharing to **Anyone with the link**; copy the link |
-| Deployed project link | URL | Streamlit **Share** link from step 2 |
-| Project explanation video | Google Drive link, up to 2 minutes | Share your screen and walk through the dashboard or the code; sharing set to anyone with the link |
-| Internship experience and feedback video | Google Drive link, about 1 minute | Selfie video |
-| Executive summary | Document | Written for stakeholders; include with the paper if the portal allows |
-
-Submit the links on the Unified Mentor project portal under **Submit project**, then click **Submit URLs**. The status moves from *Evaluation in progress* to *Evaluated*.
-
-### Research paper outline
-The portal's expected structure: title, prepared by, domain and deliverables; abstract; introduction; problem statement and objectives in your own words; dataset description; methodology (data preparation and validation, plus the analysis steps); exploratory findings and results with dashboard screenshots; KPIs; business insights and recommendations; limitations and future work; conclusion and references. Aim for at least five to six pages, saved from Word as PDF.
 
 ## Troubleshooting
 | Problem | Fix |
