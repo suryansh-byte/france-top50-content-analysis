@@ -2,6 +2,8 @@
 
 > Content-centric intelligence for **Atlantic Recording Corporation** on the French music market, built from 555 daily snapshots of the France Top 50 playlist (18 May 2024 to 27 Nov 2025).
 
+[Open the live Streamlit dashboard](https://france-top50-content-analysis-eavke8c776tspqhcbhsqir.streamlit.app/)
+
 ![Explicit vs clean overview](outputs/figures/01_explicit_overview.png)
 
 ## Table of contents
@@ -177,6 +179,8 @@ Keep `app.py`, `top50_core.py`, `requirements.txt` and `Atlantic_France.csv` in 
 1. Go to [streamlit.io](https://streamlit.io), open Cloud and join using **Continue with GitHub** (the same account that holds the repo).
 2. Click **Create app**, choose the repository and branch, and set the main file to `app.py`.
 3. Deploy. The first build takes a few minutes; the **Share** button then gives the public app link.
+
+Live dashboard: [france-top50-content-analysis-eavke8c776tspqhcbhsqir.streamlit.app](https://france-top50-content-analysis-eavke8c776tspqhcbhsqir.streamlit.app/)
 
 ### 3. Deliverables and submission checklist
 | Item | Format | Notes |
