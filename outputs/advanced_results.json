@@ -1,0 +1,325 @@
+{
+ "survival": {
+  "n_new_tracks": 674,
+  "n_left_truncated_excluded": 50,
+  "n_still_charting": 49,
+  "explicit": {
+   "Clean": {
+    "n": 227,
+    "median_days": 25.0,
+    "mean_lifespan": 57.70044052863436,
+    "survival_30d": 0.47422720341038077,
+    "survival_90d": 0.3016576614469611
+   },
+   "Explicit": {
+    "n": 447,
+    "median_days": 7.0,
+    "mean_lifespan": 33.72930648769575,
+    "survival_30d": 0.2438923630363208,
+    "survival_90d": 0.1397335751830495
+   },
+   "logrank_chi2": 18.118733890376227,
+   "logrank_p": 2.075493755904212e-05
+  },
+  "fmt": {
+   "Album": {
+    "n": 441,
+    "median_days": 6.0,
+    "mean_lifespan": 29.94557823129252,
+    "survival_30d": 0.2269508690794679,
+    "survival_90d": 0.12986520488991432
+   },
+   "Single": {
+    "n": 233,
+    "median_days": 30.0,
+    "mean_lifespan": 64.24463519313305,
+    "survival_30d": 0.4997041161984972,
+    "survival_90d": 0.3152003065761599
+   },
+   "logrank_chi2": 48.97892085889152,
+   "logrank_p": 2.587263736586465e-12
+  }
+ },
+ "decay": {
+  "single_day0": 34.347639484978544,
+  "album_day0": 28.4421768707483,
+  "single_day30": 21.914634146341463,
+  "album_day30": 25.64
+ },
+ "artists": {
+  "n_artists": 323,
+  "hhi": 160.85083621207232,
+  "top1_share": 0.07917402428916358,
+  "top5_share": 0.19218710584165194,
+  "top10_share": 0.2924069335831922,
+  "artists_for_50pct": 30,
+  "top10": {
+   "Werenoi": 0.07917402428916358,
+   "PLK": 0.03257775054956935,
+   "SDM": 0.032433601210854444,
+   "Jul": 0.025586507621896286,
+   "Ninho": 0.022415222170168295,
+   "Fav\u00e9": 0.02147825146852139,
+   "Tiakola": 0.021406176799163935,
+   "GIMS": 0.020144870085408485,
+   "KeBlack": 0.019604310065227577,
+   "Dua Lipa": 0.017586219323218855
+  },
+  "hhi_month_min": 205.2177777777778,
+  "hhi_month_max": 485.0958077376825
+ },
+ "within_artist": {
+  "n_artists": 12,
+  "n_tracks": 96,
+  "lifespan_days": {
+   "explicit_mean": 40.63244766505636,
+   "clean_mean": 27.868055555555554,
+   "mean_diff": 12.76439210950081,
+   "median_diff": -1.5,
+   "wilcoxon_p": 0.90966796875,
+   "n_pairs": 12
+  },
+  "mean_position": {
+   "explicit_mean": 36.8948090525993,
+   "clean_mean": 37.441096795272784,
+   "mean_diff": -0.5462877426734861,
+   "median_diff": 0.75,
+   "wilcoxon_p": 0.9697265625,
+   "n_pairs": 12
+  },
+  "popularity": {
+   "explicit_mean": 71.4938792747207,
+   "clean_mean": 71.59189022117411,
+   "mean_diff": -0.09801094645341024,
+   "median_diff": 0.21897817229658045,
+   "wilcoxon_p": 0.9697265625,
+   "n_pairs": 12
+  },
+  "best_position": {
+   "explicit_mean": 21.333333333333332,
+   "clean_mean": 25.916666666666668,
+   "mean_diff": -4.583333333333333,
+   "median_diff": -2.0,
+   "wilcoxon_p": 0.53369140625,
+   "n_pairs": 12
+  }
+ },
+ "clusters": {
+  "best_k": 4,
+  "silhouette": {
+   "3": 0.31731214555939746,
+   "4": 0.32840926473744547,
+   "5": 0.2802725144835129,
+   "6": 0.28747268083085964
+  },
+  "profiles": {
+   "0": {
+    "tracks": 352.0,
+    "share": 0.4861878453038674,
+    "explicit": 0.9971590909090909,
+    "single": 0.0,
+    "duration": 3.211908001893939,
+    "album_tracks": 17.0,
+    "popularity": 62.87151936696263,
+    "mean_pos": 32.4461423613345,
+    "days": 28.201704545454547,
+    "top10": 0.2727272727272727,
+    "name": "Explicit album track (mid-life)"
+   },
+   "1": {
+    "tracks": 121.0,
+    "share": 0.1671270718232044,
+    "explicit": 0.0,
+    "single": 1.0,
+    "duration": 2.952892539042601,
+    "album_tracks": 1.0,
+    "popularity": 77.87554492172632,
+    "mean_pos": 31.882409107814695,
+    "days": 71.47933884297521,
+    "top10": 0.2809917355371901,
+    "name": "Clean single (long-running)"
+   },
+   "2": {
+    "tracks": 122.0,
+    "share": 0.1685082872928177,
+    "explicit": 0.0,
+    "single": 0.0,
+    "duration": 3.317337788427596,
+    "album_tracks": 14.0,
+    "popularity": 75.10673643622778,
+    "mean_pos": 35.17746308122316,
+    "days": 25.19672131147541,
+    "top10": 0.16393442622950818,
+    "name": "Clean album track (mid-life)"
+   },
+   "3": {
+    "tracks": 129.0,
+    "share": 0.1781767955801105,
+    "explicit": 1.0,
+    "single": 1.0,
+    "duration": 3.1715652019934524,
+    "album_tracks": 1.0,
+    "popularity": 69.27273738849155,
+    "mean_pos": 30.576233706722597,
+    "days": 47.27906976744186,
+    "top10": 0.3875968992248062,
+    "name": "Explicit single (mid-life)"
+   }
+  }
+ },
+ "prediction": {
+  "n_train": 463,
+  "n_test": 211,
+  "train_end": "2025-05-17",
+  "test_start": "2025-05-19",
+  "base_rate_train": 0.26997840172786175,
+  "base_rate_test": 0.26540284360189575,
+  "models": {
+   "Content only": {
+    "features": [
+     "explicit",
+     "single",
+     "log_tracks",
+     "duration_min"
+    ],
+    "auc_logistic": 0.5383640552995391,
+    "auc_gbm": 0.5563364055299539,
+    "importance": {
+     "explicit": 0.03860887096774192,
+     "duration_min": 0.02683179723502302,
+     "log_tracks": 0.016624423963133596,
+     "single": -0.00022177419354837968
+    },
+    "coef": {
+     "explicit": 0.24089544447052802,
+     "single": -0.8595562194568457,
+     "log_tracks": -1.3489257307050309,
+     "duration_min": 0.21221143389948433
+    },
+    "auc_gbm_ci": [
+     0.47174791882762834,
+     0.6343840711175617
+    ],
+    "auc_logistic_ci": [
+     0.44865392730838954,
+     0.6174130168371698
+    ]
+   },
+   "Content + entry popularity": {
+    "features": [
+     "explicit",
+     "single",
+     "log_tracks",
+     "duration_min",
+     "entry_pop"
+    ],
+    "auc_logistic": 0.5410138248847925,
+    "auc_gbm": 0.606278801843318,
+    "importance": {
+     "entry_pop": 0.08395737327188936,
+     "log_tracks": 0.027658410138248817,
+     "duration_min": 0.019760944700460786,
+     "explicit": 0.011388248847926252,
+     "single": -0.00027937788018433387
+    },
+    "coef": {
+     "explicit": 0.26276978638253434,
+     "single": -0.872475121925661,
+     "log_tracks": -1.358754403417203,
+     "duration_min": 0.20914332239638217,
+     "entry_pop": 0.052813105033645856
+    },
+    "auc_gbm_ci": [
+     0.5139598956160784,
+     0.6875956129734503
+    ],
+    "auc_logistic_ci": [
+     0.45103618081467356,
+     0.6206573232448973
+    ]
+   }
+  }
+ },
+ "reach_rates": [
+  {
+   "Attribute": "Content",
+   "Group": "Clean",
+   "New tracks": 227,
+   "Reached Top 10": 0.2115,
+   "CI low": 0.1634,
+   "CI high": 0.2692
+  },
+  {
+   "Attribute": "Content",
+   "Group": "Explicit",
+   "New tracks": 447,
+   "Reached Top 10": 0.2975,
+   "CI low": 0.257,
+   "CI high": 0.3415
+  },
+  {
+   "Attribute": "Format",
+   "Group": "Album",
+   "New tracks": 441,
+   "Reached Top 10": 0.2381,
+   "CI low": 0.2007,
+   "CI high": 0.28
+  },
+  {
+   "Attribute": "Format",
+   "Group": "Single",
+   "New tracks": 233,
+   "Reached Top 10": 0.3262,
+   "CI low": 0.2692,
+   "CI high": 0.3888
+  },
+  {
+   "Attribute": "Size",
+   "Group": "Large album (18+)",
+   "New tracks": 163,
+   "Reached Top 10": 0.1411,
+   "CI low": 0.0959,
+   "CI high": 0.2028
+  },
+  {
+   "Attribute": "Size",
+   "Group": "Other album (2-17)",
+   "New tracks": 278,
+   "Reached Top 10": 0.295,
+   "CI low": 0.2444,
+   "CI high": 0.3511
+  },
+  {
+   "Attribute": "Size",
+   "Group": "Single",
+   "New tracks": 233,
+   "Reached Top 10": 0.3262,
+   "CI low": 0.2692,
+   "CI high": 0.3888
+  },
+  {
+   "Attribute": "Length",
+   "Group": "Long",
+   "New tracks": 181,
+   "Reached Top 10": 0.2983,
+   "CI low": 0.2364,
+   "CI high": 0.3686
+  },
+  {
+   "Attribute": "Length",
+   "Group": "Medium",
+   "New tracks": 397,
+   "Reached Top 10": 0.2695,
+   "CI low": 0.2282,
+   "CI high": 0.3152
+  },
+  {
+   "Attribute": "Length",
+   "Group": "Short",
+   "New tracks": 96,
+   "Reached Top 10": 0.2083,
+   "CI low": 0.1391,
+   "CI high": 0.3
+  }
+ ]
+}

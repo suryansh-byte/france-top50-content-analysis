@@ -1,0 +1,354 @@
+{
+ "validation": {
+  "raw_rows": 27800,
+  "days_in_file": 555,
+  "days_not_50": {
+   "2025-03-01": 100
+  },
+  "duplicate_rows_removed": 50,
+  "calendar_days_span": 559,
+  "missing_calendar_days": [
+   "2025-03-14",
+   "2025-03-25",
+   "2025-07-11",
+   "2025-08-13"
+  ],
+  "days_with_exactly_50_after_clean": 555,
+  "invalid_rows_removed": 1,
+  "album_type_labels": {
+   "album": 14672,
+   "single": 13068,
+   "compilation": 9
+  },
+  "tracks_with_inconsistent_explicit_flag": 5,
+  "zero_popularity_rows": 72,
+  "clean_rows": 27749,
+  "date_min": "2024-05-18",
+  "date_max": "2025-11-27",
+  "unique_tracks": 724
+ },
+ "kpis_all": {
+  "Explicit Content Share": 0.5626869436736459,
+  "Clean Content Dominance Ratio": 0.7771871397463814,
+  "Single vs Album Track Ratio": 0.890130100129419,
+  "Average Song Duration (min)": 3.091412419666775,
+  "Album Size Impact Index": 0.9446931971308047,
+  "Content Acceptance Score (Explicit)": 102.00033847220983,
+  "Content Acceptance Score (Single)": 105.41291286006664
+ },
+ "kpis_by_tier": {
+  "Top 10": {
+   "Explicit Content Share": 0.6244368354658497,
+   "Clean Content Dominance Ratio": 0.6014430014430014,
+   "Single vs Album Track Ratio": 1.0303695572630809,
+   "Average Song Duration (min)": 3.088291560040848,
+   "Album Size Impact Index": 0.9400334491678893,
+   "Content Acceptance Score (Explicit)": 100.00043482766594,
+   "Content Acceptance Score (Single)": 100.46889399996071
+  },
+  "Top 25": {
+   "Explicit Content Share": 0.5769785209744847,
+   "Clean Content Dominance Ratio": 0.7331667707682699,
+   "Single vs Album Track Ratio": 1.039694207586004,
+   "Average Song Duration (min)": 3.0845580762577485,
+   "Album Size Impact Index": 0.9631969140487738,
+   "Content Acceptance Score (Explicit)": 101.16552836617323,
+   "Content Acceptance Score (Single)": 100.34257644793468
+  },
+  "Top 50": {
+   "Explicit Content Share": 0.5626869436736459,
+   "Clean Content Dominance Ratio": 0.7771871397463814,
+   "Single vs Album Track Ratio": 0.890130100129419,
+   "Average Song Duration (min)": 3.091412419666775,
+   "Album Size Impact Index": 0.9446931971308047,
+   "Content Acceptance Score (Explicit)": 102.00033847220983,
+   "Content Acceptance Score (Single)": 105.41291286006664
+  }
+ },
+ "explicit": {
+  "by_content": {
+   "Clean": {
+    "rows": 12135,
+    "mean_pop": 80.931,
+    "median_pop": 81.0,
+    "mean_pos": 26.157,
+    "mean_dur": 3.042
+   },
+   "Explicit": {
+    "rows": 15614,
+    "mean_pop": 73.648,
+    "median_pop": 74.0,
+    "mean_pos": 24.991,
+    "mean_dur": 3.129
+   }
+  },
+  "share_by_tier": {
+   "Top 10": 0.6244368354658497,
+   "Top 25": 0.5769785209744847,
+   "Top 50": 0.5626869436736459
+  },
+  "mannwhitney_pop_p": 0.0,
+  "mannwhitney_pos_p": 2.4075319030104374e-11,
+  "chi2_top10_vs_rest_p": 4.09563363366964e-25,
+  "monthly_share": {
+   "2024-05": 0.569,
+   "2024-06": 0.627,
+   "2024-07": 0.635,
+   "2024-08": 0.55,
+   "2024-09": 0.665,
+   "2024-10": 0.67,
+   "2024-11": 0.601,
+   "2024-12": 0.564,
+   "2025-01": 0.606,
+   "2025-02": 0.591,
+   "2025-03": 0.498,
+   "2025-04": 0.473,
+   "2025-05": 0.464,
+   "2025-06": 0.473,
+   "2025-07": 0.453,
+   "2025-08": 0.464,
+   "2025-09": 0.543,
+   "2025-10": 0.657,
+   "2025-11": 0.586
+  },
+  "share_rank_1_10": 0.6244368354658497,
+  "share_rank_41_50": 0.545045045045045
+ },
+ "robustness": {
+  "unique_tracks": 724,
+  "unique_explicit_share": 0.6629834254143646,
+  "unique_single_share": 0.3453038674033149,
+  "top_artist": "Werenoi",
+  "top_artist_row_share": 0.07917402428916358,
+  "explicit_share_excl_top_artist": 0.5250860989355041,
+  "mean_days_on_chart_explicit": 33.38333333333333,
+  "mean_days_on_chart_clean": 48.05327868852459,
+  "median_days_explicit": 7.0,
+  "median_days_clean": 13.0,
+  "mean_days_single": 58.992,
+  "mean_days_album": 27.428270042194093,
+  "median_days_single": 23.0,
+  "median_days_album": 6.0,
+  "top_artists": {
+   "Werenoi": 2197,
+   "PLK": 904,
+   "SDM": 900,
+   "Jul": 710,
+   "Ninho": 622,
+   "Fav\u00e9": 596,
+   "Tiakola": 594,
+   "GIMS": 559
+  }
+ },
+ "format": {
+  "by_format": {
+   "Album": {
+    "rows": 14681,
+    "mean_pop": 73.306,
+    "mean_pos": 26.729
+   },
+   "Single": {
+    "rows": 13068,
+    "mean_pop": 80.796,
+    "mean_pos": 24.121
+   }
+  },
+  "by_album_type_rows": {
+   "Album": 14672,
+   "Single": 13068,
+   "Compilation": 9
+  },
+  "single_share_by_tier": {
+   "Top 10": 0.5074788250135159,
+   "Top 25": 0.5097304310220556,
+   "Top 50": 0.47093588958160654
+  },
+  "mannwhitney_pop_p": 0.0,
+  "format_by_content": {
+   "Album": {
+    "Clean": 0.276,
+    "Explicit": 0.724
+   },
+   "Single": {
+    "Clean": 0.618,
+    "Explicit": 0.382
+   }
+  },
+  "monthly_single_share": {
+   "2024-05": 0.41,
+   "2024-06": 0.441,
+   "2024-07": 0.379,
+   "2024-08": 0.52,
+   "2024-09": 0.483,
+   "2024-10": 0.526,
+   "2024-11": 0.575,
+   "2024-12": 0.449,
+   "2025-01": 0.505,
+   "2025-02": 0.466,
+   "2025-03": 0.51,
+   "2025-04": 0.429,
+   "2025-05": 0.446,
+   "2025-06": 0.429,
+   "2025-07": 0.513,
+   "2025-08": 0.573,
+   "2025-09": 0.502,
+   "2025-10": 0.35,
+   "2025-11": 0.41
+  }
+ },
+ "album_structure": {
+  "by_bucket": {
+   "Single (1 track)": {
+    "rows": 11310,
+    "mean_pop": 80.876,
+    "mean_pos": 23.633
+   },
+   "Compact (2-12)": {
+    "rows": 5368,
+    "mean_pop": 76.953,
+    "mean_pos": 26.033
+   },
+   "Standard (13-17)": {
+    "rows": 7647,
+    "mean_pop": 73.307,
+    "mean_pos": 26.312
+   },
+   "Large (18+)": {
+    "rows": 3424,
+    "mean_pop": 71.16,
+    "mean_pos": 29.025
+   }
+  },
+  "album_tracks_median": 15.0,
+  "album_tracks_mean": 15.665009195558886,
+  "spearman_size_pop": -0.1107121505934068,
+  "spearman_size_pos": 0.0633755530923985,
+  "avg_charting_tracks_per_album_per_day": 1.2686657449014864,
+  "share_album_days_with_3plus_tracks": 0.036467334946422396
+ },
+ "duration": {
+  "mean_min": 3.091412419666775,
+  "median_min": 3.0,
+  "p10": 2.4631333333333334,
+  "p90": 3.818216666666667,
+  "by_bucket": {
+   "Short (<2.5 min)": {
+    "rows": 3576,
+    "mean_pop": 77.204,
+    "mean_pos": 26.123
+   },
+   "Medium (2.5-3.5 min)": {
+    "rows": 17646,
+    "mean_pop": 75.935,
+    "mean_pos": 25.405
+   },
+   "Long (>3.5 min)": {
+    "rows": 6527,
+    "mean_pop": 79.095,
+    "mean_pos": 25.419
+   }
+  },
+  "bucket_share": {
+   "Medium (2.5-3.5 min)": 0.636,
+   "Long (>3.5 min)": 0.235,
+   "Short (<2.5 min)": 0.129
+  },
+  "spearman_dur_pos": 0.007785767839098758,
+  "spearman_dur_pos_p": 0.19465979556868654,
+  "spearman_dur_pop": 0.09909421199934956,
+  "mean_min_by_tier": {
+   "Top 10": 3.088291560040848,
+   "Top 25": 3.0845580762577485,
+   "Top 50": 3.091412419666775
+  },
+  "mean_min_explicit": 3.1294436851543486,
+  "mean_min_clean": 3.0424779178684243,
+  "mean_min_single": 3.015992292878278,
+  "mean_min_album": 3.1585461446767926
+ },
+ "profiles": {
+  "Explicit | Album | Medium": {
+   "Top 50": 0.247,
+   "Top 10": 0.285,
+   "Top 25": 0.253,
+   "Top 10 index": 116.0
+  },
+  "Clean | Single | Medium": {
+   "Top 50": 0.217,
+   "Top 10": 0.215,
+   "Top 25": 0.221,
+   "Top 10 index": 99.0
+  },
+  "Explicit | Album | Long": {
+   "Top 50": 0.102,
+   "Top 10": 0.071,
+   "Top 25": 0.092,
+   "Top 10 index": 70.0
+  },
+  "Explicit | Single | Medium": {
+   "Top 50": 0.091,
+   "Top 10": 0.088,
+   "Top 25": 0.098,
+   "Top 10 index": 97.0
+  },
+  "Clean | Album | Medium": {
+   "Top 50": 0.081,
+   "Top 10": 0.067,
+   "Top 25": 0.061,
+   "Top 10 index": 82.0
+  },
+  "Explicit | Single | Long": {
+   "Top 50": 0.054,
+   "Top 10": 0.12,
+   "Top 25": 0.073,
+   "Top 10 index": 223.0
+  },
+  "Clean | Album | Long": {
+   "Top 50": 0.047,
+   "Top 10": 0.028,
+   "Top 25": 0.036,
+   "Top 10 index": 60.0
+  },
+  "Clean | Single | Short": {
+   "Top 50": 0.042,
+   "Top 10": 0.024,
+   "Top 25": 0.038,
+   "Top 10 index": 56.0
+  },
+  "Explicit | Single | Short": {
+   "Top 50": 0.035,
+   "Top 10": 0.049,
+   "Top 25": 0.038,
+   "Top 10 index": 141.0
+  },
+  "Explicit | Album | Short": {
+   "Top 50": 0.034,
+   "Top 10": 0.01,
+   "Top 25": 0.023,
+   "Top 10 index": 31.0
+  }
+ },
+ "profile_attribute_density": {
+  "Top 10": {
+   "explicit": 0.6244368354658497,
+   "single": 0.5074788250135159,
+   "long_track": 0.231032618489818,
+   "short_track": 0.11425482068841232,
+   "large_album_18plus": 0.07334654892773473
+  },
+  "Top 25": {
+   "explicit": 0.5769785209744847,
+   "single": 0.5097304310220556,
+   "long_track": 0.24167507568113017,
+   "short_track": 0.1257027533515929,
+   "large_album_18plus": 0.09860170102349719
+  },
+  "Top 50": {
+   "explicit": 0.5626869436736459,
+   "single": 0.47093588958160654,
+   "long_track": 0.2352156834480522,
+   "short_track": 0.12886950881112832,
+   "large_album_18plus": 0.1233918339399618
+  }
+ }
+}
